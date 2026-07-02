@@ -11,7 +11,8 @@ export const appConfig = {
   },
 
   api: {
-    baseUrl: import.meta.env.VITE_API_BASE_URL || 'https://restcountries.com/v3.1',
+    baseUrl: import.meta.env.VITE_API_BASE_URL || 'https://api.restcountries.com/countries/v5',
+    apiKey: import.meta.env.VITE_API_KEY || '',
     timeout: parseInt(import.meta.env.VITE_API_TIMEOUT) || 15000,
     retryAttempts: parseInt(import.meta.env.VITE_RETRY_ATTEMPTS) || 3,
     retryDelay: parseInt(import.meta.env.VITE_RETRY_DELAY) || 1000,
