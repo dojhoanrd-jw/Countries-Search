@@ -18,6 +18,7 @@ vi.mock('@/shared/services', async () => {
 // Mock data
 const mockCountries: Country[] = [
   {
+    cca2: 'US',
     cca3: 'USA',
     name: { common: 'United States', official: 'United States of America' },
     capital: ['Washington, D.C.'],
@@ -31,9 +32,10 @@ const mockCountries: Country[] = [
     timezones: ['UTC-12:00'],
     borders: ['CAN', 'MEX'],
     latlng: [38, -97],
-    maps: { googleMaps: 'https://goo.gl/maps/e8M246zY4BSjkjAv6' },
+    maps: { googleMaps: 'https://goo.gl/maps/e8M246zY4BSjkjAv6', openStreetMaps: '' },
   },
   {
+    cca2: 'CA',
     cca3: 'CAN',
     name: { common: 'Canada', official: 'Canada' },
     capital: ['Ottawa'],
@@ -47,9 +49,10 @@ const mockCountries: Country[] = [
     timezones: ['UTC-08:00'],
     borders: ['USA'],
     latlng: [60, -95],
-    maps: { googleMaps: 'https://goo.gl/maps/rwBcqgt6B2U2q3fN9' },
+    maps: { googleMaps: 'https://goo.gl/maps/rwBcqgt6B2U2q3fN9', openStreetMaps: '' },
   },
   {
+    cca2: 'MX',
     cca3: 'MEX',
     name: { common: 'Mexico', official: 'United Mexican States' },
     capital: ['Mexico City'],
@@ -63,9 +66,10 @@ const mockCountries: Country[] = [
     timezones: ['UTC-08:00'],
     borders: ['BLZ', 'GTM', 'USA'],
     latlng: [23, -102],
-    maps: { googleMaps: 'https://goo.gl/maps/s5g7imNPMDEePxzbA' },
+    maps: { googleMaps: 'https://goo.gl/maps/s5g7imNPMDEePxzbA', openStreetMaps: '' },
   },
   {
+    cca2: 'FR',
     cca3: 'FRA',
     name: { common: 'France', official: 'French Republic' },
     capital: ['Paris'],
@@ -79,7 +83,7 @@ const mockCountries: Country[] = [
     timezones: ['UTC+01:00'],
     borders: ['AND', 'BEL', 'DEU', 'ITA', 'LUX', 'MCO', 'ESP', 'CHE'],
     latlng: [46, 2],
-    maps: { googleMaps: 'https://goo.gl/maps/g7QxxSFsWyTPKuzd7' },
+    maps: { googleMaps: 'https://goo.gl/maps/g7QxxSFsWyTPKuzd7', openStreetMaps: '' },
   },
 ]
 

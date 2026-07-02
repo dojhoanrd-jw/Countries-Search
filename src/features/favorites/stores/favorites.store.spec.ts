@@ -6,6 +6,7 @@ import type { Country } from '@/core/types'
 
 // Mock data
 const mockCountry1: Country = {
+  cca2: 'US',
   cca3: 'USA',
   name: {
     common: 'United States',
@@ -25,10 +26,11 @@ const mockCountry1: Country = {
   timezones: ['UTC-12:00', 'UTC-11:00', 'UTC-10:00'],
   borders: ['CAN', 'MEX'],
   latlng: [38, -97],
-  maps: { googleMaps: 'https://goo.gl/maps/e8M246zY4BSjkjAv6' },
+  maps: { googleMaps: 'https://goo.gl/maps/e8M246zY4BSjkjAv6', openStreetMaps: '' },
 }
 
 const mockCountry2: Country = {
+  cca2: 'CA',
   cca3: 'CAN',
   name: {
     common: 'Canada',
@@ -48,10 +50,11 @@ const mockCountry2: Country = {
   timezones: ['UTC-08:00', 'UTC-07:00', 'UTC-06:00'],
   borders: ['USA'],
   latlng: [60, -95],
-  maps: { googleMaps: 'https://goo.gl/maps/rwBcqgt6B2U2q3fN9' },
+  maps: { googleMaps: 'https://goo.gl/maps/rwBcqgt6B2U2q3fN9', openStreetMaps: '' },
 }
 
 const mockCountry3: Country = {
+  cca2: 'MX',
   cca3: 'MEX',
   name: {
     common: 'Mexico',
@@ -71,7 +74,7 @@ const mockCountry3: Country = {
   timezones: ['UTC-08:00', 'UTC-07:00', 'UTC-06:00'],
   borders: ['BLZ', 'GTM', 'USA'],
   latlng: [23, -102],
-  maps: { googleMaps: 'https://goo.gl/maps/s5g7imNPMDEePxzbA' },
+  maps: { googleMaps: 'https://goo.gl/maps/s5g7imNPMDEePxzbA', openStreetMaps: '' },
 }
 
 describe('useFavoritesStore', () => {

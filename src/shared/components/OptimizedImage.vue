@@ -46,7 +46,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, onMounted, onUnmounted, watch } from 'vue'
 import { ImageOff } from 'lucide-vue-next'
 
 interface Props {
@@ -70,6 +70,24 @@ const imageLoaded = ref(false)
 const imageError = ref(false)
 let observer: IntersectionObserver | null = null
 
+// Watch for src changes and handle empty/falsy src values immediately
+watch(
+  () => props.src,
+  (newSrc) => {
+    if (!newSrc) {
+      imageError.value = true
+      imageLoaded.value = false
+    } else {
+      imageError.value = false
+      imageLoaded.value = false
+      if (imageRef.value) {
+        loadImage()
+      }
+    }
+  },
+  { immediate: true }
+)
+
 const handleImageLoad = () => {
   imageLoaded.value = true
 }
@@ -85,6 +103,10 @@ const loadImage = () => {
 }
 
 onMounted(() => {
+  if (!props.src) {
+    imageError.value = true
+    return
+  }
   if (!imageRef.value) return
 
   // Use Intersection Observer for lazy loading

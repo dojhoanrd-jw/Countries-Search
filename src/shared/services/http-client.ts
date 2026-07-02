@@ -73,12 +73,14 @@ export class HttpClient {
   private retryDelay: number
 
   constructor(baseURL: string, timeout: number, cacheTTLMinutes: number, retryAttempts: number, retryDelay = 1000) {
+    const apiKey = appConfig.api.apiKey
     this.axiosInstance = axios.create({
       baseURL,
       timeout,
       headers: {
         'Content-Type': 'application/json',
         'Accept': 'application/json',
+        ...(apiKey ? { Authorization: `Bearer ${apiKey}` } : {}),
       },
     })
 

@@ -139,10 +139,10 @@ export function useLocalStorage<T>(
 /**
  * Simple string storage (no serialization)
  */
-export function useLocalStorageString(key: string, defaultValue: string) {
-  return useLocalStorage(key, defaultValue, {
+export function useLocalStorageString<T extends string = string>(key: string, defaultValue: T) {
+  return useLocalStorage<T>(key, defaultValue, {
     serializer: {
-      read: (value) => value,
+      read: (value) => value as T,
       write: (value) => value,
     },
   })

@@ -57,7 +57,7 @@ const routes: RouteRecordRaw[] = [
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes,
-  scrollBehavior(to, from, savedPosition) {
+  scrollBehavior(_to, _from, savedPosition) {
     if (savedPosition) {
       return savedPosition
     }
@@ -66,7 +66,7 @@ const router = createRouter({
 })
 
 // Navigation guards can be added here
-router.beforeEach((to, from, next) => {
+router.beforeEach((to, _from, next) => {
   // Update document title
   const defaultTitle = 'Countries Search'
   document.title = to.meta.title ? `${to.meta.title} | ${defaultTitle}` : defaultTitle

@@ -138,7 +138,7 @@ describe('useLocalStorageString', () => {
   })
 
   it('should store and retrieve string without JSON serialization', async () => {
-    const { data } = useLocalStorageString('test-key', 'default')
+    const { data } = useLocalStorageString<string>('test-key', 'default')
 
     data.value = 'plain-string'
     await nextTick()

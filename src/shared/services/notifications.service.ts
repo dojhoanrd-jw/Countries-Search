@@ -18,7 +18,7 @@ export const useNotificationsStore = defineStore('notifications', () => {
   const show = (
     message: string,
     type: NotificationType = 'info',
-    duration = appConfig.notifications.duration[type]
+    duration: number = appConfig.notifications.duration[type]
   ) => {
     // Prevent duplicate notifications
     const exists = notifications.value.some(

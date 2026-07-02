@@ -100,8 +100,12 @@
     "cards": {
       "totalCountries": "Total Countries",
       "totalPopulation": "Total Population",
+      "averagePopulation": "Average Population",
+      "totalRegions": "Regions",
       "largestCountry": "Largest Country",
-      "mostPopulous": "Most Populous"
+      "smallestCountry": "Smallest Country",
+      "mostPopulous": "Most Populous",
+      "leastPopulous": "Least Populous"
     },
     "charts": {
       "populationByRegion": "Population by Region",

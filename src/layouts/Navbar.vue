@@ -4,7 +4,7 @@
       <div class="flex justify-between items-center h-16">
         <div class="flex items-center space-x-8">
           <router-link :to="ROUTES.DASHBOARD" class="flex items-center space-x-2 text-xl font-bold text-primary-600 dark:text-primary-400">
-            <Globe class="w-8 h-8" />
+            <img src="/favicon.svg" alt="Logo" class="w-8 h-8" />
             <span>{{ appConfig.app.name }}</span>
           </router-link>
 
@@ -138,7 +138,7 @@
 
 <script setup lang="ts">
 import { ref } from 'vue'
-import { Globe, LayoutDashboard, BarChart3, Heart, GitCompare, Sun, Moon, Menu } from 'lucide-vue-next'
+import { LayoutDashboard, BarChart3, Heart, GitCompare, Sun, Moon, Menu } from 'lucide-vue-next'
 import { useThemeStore } from '@/shared/services'
 import { useFavoritesStore } from '@/features/favorites'
 import { useI18n } from 'vue-i18n'

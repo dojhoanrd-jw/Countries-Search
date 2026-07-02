@@ -42,7 +42,7 @@
               <User class="w-8 h-8 text-teal-600 dark:text-teal-400" />
               <BarChart3 class="w-5 h-5 text-teal-600" />
             </div>
-            <h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium mb-1">{{ $t('countryCard.population') }}</h3>
+            <h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium mb-1">{{ $t('statistics.cards.averagePopulation') }}</h3>
             <p class="text-3xl font-bold text-gray-900 dark:text-white">
               {{ formatLargeNumber(Math.round(stats.averagePopulation)) }}
             </p>
@@ -53,7 +53,7 @@
               <Globe2 class="w-8 h-8 text-orange-600 dark:text-orange-400" />
               <Activity class="w-5 h-5 text-orange-600" />
             </div>
-            <h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium mb-1">{{ $t('countryCard.region') }}</h3>
+            <h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium mb-1">{{ $t('statistics.cards.totalRegions') }}</h3>
             <p class="text-3xl font-bold text-gray-900 dark:text-white">
               {{ Object.keys(stats.regionDistribution).length }}
             </p>
@@ -118,7 +118,7 @@
 
           <div v-if="stats.leastPopulated" class="record-card glass-purple border-l-4 border-purple-500">
             <Users class="w-8 h-8 text-purple-600 dark:text-purple-400 mb-3" />
-            <h3 class="text-sm font-medium text-gray-600 dark:text-gray-400 mb-2">{{ $t('countryCard.population') }}</h3>
+            <h3 class="text-sm font-medium text-gray-600 dark:text-gray-400 mb-2">{{ $t('statistics.cards.leastPopulous') }}</h3>
             <p class="font-bold text-gray-900 dark:text-white mb-1">{{ getCountryName(stats.leastPopulated) }}</p>
             <p class="text-sm text-gray-600 dark:text-gray-400">
               {{ formatLargeNumber(stats.leastPopulated.population) }}
@@ -127,7 +127,7 @@
 
           <div v-if="stats.smallestCountry" class="record-card glass-pink border-l-4 border-pink-500">
             <Minimize class="w-8 h-8 text-pink-600 dark:text-pink-400 mb-3" />
-            <h3 class="text-sm font-medium text-gray-600 dark:text-gray-400 mb-2">{{ $t('countryCard.area') }}</h3>
+            <h3 class="text-sm font-medium text-gray-600 dark:text-gray-400 mb-2">{{ $t('statistics.cards.smallestCountry') }}</h3>
             <p class="font-bold text-gray-900 dark:text-white mb-1">{{ getCountryName(stats.smallestCountry) }}</p>
             <p class="text-sm text-gray-600 dark:text-gray-400">
               {{ formatLargeNumber(stats.smallestCountry.area) }} km²
